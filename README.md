@@ -52,7 +52,7 @@ Each move takes one coin from each of k of the n piles. A player who can't move 
 
 ## How to check
 
-Run the commands in each problem's folder. The checkers need only Python 3. [1.3](stacking-game/hexagon-shapes), [1.6](stacking-game/large-triangles), [1.9](stacking-game/exact-chessboards), [2.1](voting-committees) and [3.1](sorting-networks) also use a C++17 compiler. [4.1](coin-piles) also uses Z3 and cvc5. The Lean proofs need Lean 4 with Mathlib.
+Run the commands in each problem's folder. The checkers need only Python 3. [1.3](stacking-game/hexagon-shapes), [1.6](stacking-game/large-triangles), [1.8](stacking-game/hexagon-boards), [1.9](stacking-game/exact-chessboards), [2.1](voting-committees) and [3.1](sorting-networks) also use a C++17 compiler. [1.8](stacking-game/hexagon-boards) also uses python-sat, and [4.1](coin-piles) uses Z3 and cvc5. The Lean proofs need Lean 4 with Mathlib.
 
 ## Notes and review
 
