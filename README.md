@@ -28,7 +28,7 @@ Voters with different weights rank three options. First place scores 1 and third
 
 | No. | Problem | Result | Note |
 |---|---|---|---|
-| 2.1 | [Possible scores for second place](voting-committees) | The range can have a gap with five or more voters. Four voters is still open. | No note yet |
+| 2.1 | [Possible scores for second place](voting-committees) | The range can have a gap with five or more voters. With four it never does. | No note yet |
 
 ## 3. Sorting networks
 
@@ -40,9 +40,19 @@ A sorting network sorts any input with a fixed list of comparisons. His table li
 |---|---|---|---|
 | 3.1 | [Fewer swaps for 15 and 16 items](sorting-networks) | 40 swaps at worst for 15 items, down from 41. 45 for 16 items, down from 46. | No note yet |
 
+## 4. Coin piles
+
+Matthieu Dufour and Silvia Heubach, [arXiv:2404.06608](https://arxiv.org/abs/2404.06608), Open Problem 5
+
+Each move takes one coin from each of k of the n piles. A player who can't move loses.
+
+| No. | Problem | Result | Note |
+|---|---|---|---|
+| 4.1 | [Adding a move that takes from every pile](coin-piles) | Every losing position still loses in the old game only when k = n - 1, and for 5 or 6 piles with k = 2. | No note yet |
+
 ## How to check
 
-Run the commands in each problem's folder. The checkers need only Python 3. [1.3](stacking-game/hexagon-shapes), [1.6](stacking-game/large-triangles), [1.9](stacking-game/exact-chessboards) and [3.1](sorting-networks) also use a C++17 compiler. The Lean proofs need Lean 4 with Mathlib.
+Run the commands in each problem's folder. The checkers need only Python 3. [1.3](stacking-game/hexagon-shapes), [1.6](stacking-game/large-triangles), [1.9](stacking-game/exact-chessboards), [2.1](voting-committees) and [3.1](sorting-networks) also use a C++17 compiler. [4.1](coin-piles) also uses Z3 and cvc5. The Lean proofs need Lean 4 with Mathlib.
 
 ## Notes and review
 
