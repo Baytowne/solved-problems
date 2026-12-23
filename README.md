@@ -18,6 +18,7 @@ Each cell starts with one token. You can move a whole stack onto a neighboring s
 | 1.6 | [Large triangles](stacking-game/large-triangles) | The formula in [1.2](stacking-game/triangle-15) fails for every triangle with 391 or more rows. | No note yet |
 | 1.7 | [Wraparound chessboards](stacking-game/wraparound-boards) | The expected formula fails for endlessly many boards that are 7 wide. | No note yet |
 | 1.8 | [Three hexagonal boards](stacking-game/hexagon-boards) | The 8 by 11, 9 by 9 and 9 by 10 boards each need 4 stacks. | No note yet |
+| 1.9 | [Exact answer for large chessboards](stacking-game/exact-chessboards) | If both sides are at least 291, the fewest stacks is the number of cells divided by 66, rounded up. | No note yet |
 
 ## 2. Voting committees
 
@@ -31,7 +32,7 @@ Voters with different weights rank three options. First place scores 1 and third
 
 ## How to check
 
-Run the commands in each problem's folder. The checkers need only Python 3. Recounting the shapes in [1.3](stacking-game/hexagon-shapes) takes a C++17 compiler. The Lean proofs need Lean 4 with Mathlib.
+Run the commands in each problem's folder. The checkers need only Python 3. [1.3](stacking-game/hexagon-shapes), [1.6](stacking-game/large-triangles) and [1.9](stacking-game/exact-chessboards) also use a C++17 compiler. The Lean proofs need Lean 4 with Mathlib.
 
 ## Notes and review
 

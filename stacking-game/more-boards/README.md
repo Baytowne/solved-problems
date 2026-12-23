@@ -26,7 +26,7 @@ These are the fewest stacks possible on each board, using the paper's limit of 6
 | 12 by 22 wraparound | 4 |
 | 14 by 14 wraparound | 3 |
 
-The ordinary 8 by 33 board splits into four stacks of 66. Using copies of it, you can finish any a by b chessboard with both sides at least 224 in at most ab/66 + 16 stacks. With more small boards as building blocks, 16 drops to 7. Lean accepts a proof with 56. The note for [problem 1.4](../large-chessboards) gives ab/66 + 5191 for a at least 263 and b at least 355.
+The ordinary 8 by 33 board splits into four stacks of 66. Using copies of it, you can finish any a by b chessboard with both sides at least 224 in at most ab/66 + 16 stacks. With more small boards as building blocks, 16 drops to 7. [Problem 1.9](../exact-chessboards) gives the exact answer once both sides are at least 291. Lean accepts a proof with 56. The note for [problem 1.4](../large-chessboards) gives ab/66 + 5191 for a at least 263 and b at least 355.
 
 ### Triangles
 
