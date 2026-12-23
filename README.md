@@ -1,20 +1,43 @@
 # Solved problems
 
-Open math problems I've worked on, with the solutions and programs to check them yourself.
+Open math problems I've worked on. Each problem links to the files you can use to check the result.
 
-| Problem | Result | Note |
-|---|---|---|
-| [Five undecided boards](stacking-game/five-boards) | All five settled | [10.5281/zenodo.25554621](https://doi.org/10.5281/zenodo.25554621) |
-| [The triangle conjecture](stacking-game/triangle-15) | False at 15 rows | [10.5281/zenodo.25555484](https://doi.org/10.5281/zenodo.25555484) |
-| [Hexagon shapes one stack can gather](stacking-game/hexagon-shapes) | 16,974,721 shapes | [10.5281/zenodo.25556160](https://doi.org/10.5281/zenodo.25556160) |
-| [Large chessboards](stacking-game/large-chessboards) | Waste stays under a fixed limit | [10.5281/zenodo.25559991](https://doi.org/10.5281/zenodo.25559991) |
-| [More boards](stacking-game/more-boards) | 11 chessboards and 4 triangles | |
-| [Voting committees](voting-committees) | The range can have a gap with 5 or more voters | |
+## 1. Stacking game
 
-The first five come from Hervé Hocquard's paper [How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412). Every cell of a board starts with one token. A move takes a whole stack onto a neighboring stack that is at least as tall. The goal is to finish with as few stacks as possible.
+Hervé Hocquard, [How many stacks? Total acquisition on four planar lattices](https://arxiv.org/abs/2612.32412)
 
-Where there is a Zenodo note, it is the official version. The solutions, proofs and programs were made by Claude (Anthropic) working at my direction. None of this has been peer reviewed.
+Each cell starts with one token. You can move a whole stack onto a neighboring stack at least as tall. The goal is to finish with as few stacks as possible. Hocquard proves that a chessboard stack can hold at most 66 tokens. So the number of cells divided by 66 is a lower limit on the number of stacks.
 
-The checkers need only Python 3. The `.lean` files need Lean 4 with Mathlib.
+| No. | Problem | Result | Note |
+|---|---|---|---|
+| 1.1 | [Five undecided chessboards](stacking-game/five-boards) | The four square boards need 6, 7, 8 and 9 stacks. The wraparound board needs 3. | [Zenodo](https://doi.org/10.5281/zenodo.25554621) |
+| 1.2 | [The triangle conjecture](stacking-game/triangle-15) | For 15 rows the formula gives 34 stacks. The exact answer is 33. | [Zenodo](https://doi.org/10.5281/zenodo.25555484) |
+| 1.3 | [Shapes on a hexagonal grid](stacking-game/hexagon-shapes) | 16,974,721 shapes can form one stack, counting rotations and reflections as the same shape. | [Zenodo](https://doi.org/10.5281/zenodo.25556160) |
+| 1.4 | [Large chessboards](stacking-game/large-chessboards) | The number of extra stacks above that lower limit stays bounded as the board grows. | [Zenodo](https://doi.org/10.5281/zenodo.25559991) |
+| 1.5 | [Eleven chessboards and four larger triangles](stacking-game/more-boards) | Exact answers for 11 boards. The limit on extra stacks in [1.4](stacking-game/large-chessboards) drops to 16 for boards with both sides at least 224. Four triangles beat the formula in [1.2](stacking-game/triangle-15). | No note yet |
 
-Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+## 2. Voting committees
+
+Sascha Kurz, [Weighted scoring committees with three alternatives](https://arxiv.org/abs/2612.34911), Section 6
+
+Voters with different weights rank three options. First place scores 1 and third place scores 0. Which scores for second place keep the winner the same for every set of rankings if you can adjust the weights?
+
+| No. | Problem | Result | Note |
+|---|---|---|---|
+| 2.1 | [Possible scores for second place](voting-committees) | The range can have a gap with five or more voters. Four voters is still open. | No note yet |
+
+## How to check
+
+Run the commands in each problem's folder. The checkers need only Python 3. Recounting the shapes in [1.3](stacking-game/hexagon-shapes) takes a C++17 compiler. The Lean proofs need Lean 4 with Mathlib.
+
+## Notes and review
+
+Where there is a Zenodo note, it is the official version. None of this has been peer reviewed.
+
+## AI credit
+
+Claude (Anthropic) made the solutions, proofs and programs at my direction.
+
+## Licence
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
