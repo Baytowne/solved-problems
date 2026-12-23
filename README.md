@@ -30,9 +30,19 @@ Voters with different weights rank three options. First place scores 1 and third
 |---|---|---|---|
 | 2.1 | [Possible scores for second place](voting-committees) | The range can have a gap with five or more voters. Four voters is still open. | No note yet |
 
+## 3. Sorting networks
+
+Bert Dobbelaere, [Sorting networks optimized for worst case swap count](https://bertdobbelaere.github.io/sorting_networks_maxswaps.html)
+
+A sorting network sorts any input with a fixed list of comparisons. His table lists the fewest swaps known in the worst case.
+
+| No. | Problem | Result | Note |
+|---|---|---|---|
+| 3.1 | [Fewer swaps for 15 and 16 items](sorting-networks) | 40 swaps at worst for 15 items, down from 41. 45 for 16 items, down from 46. | No note yet |
+
 ## How to check
 
-Run the commands in each problem's folder. The checkers need only Python 3. [1.3](stacking-game/hexagon-shapes), [1.6](stacking-game/large-triangles) and [1.9](stacking-game/exact-chessboards) also use a C++17 compiler. The Lean proofs need Lean 4 with Mathlib.
+Run the commands in each problem's folder. The checkers need only Python 3. [1.3](stacking-game/hexagon-shapes), [1.6](stacking-game/large-triangles), [1.9](stacking-game/exact-chessboards) and [3.1](sorting-networks) also use a C++17 compiler. The Lean proofs need Lean 4 with Mathlib.
 
 ## Notes and review
 
