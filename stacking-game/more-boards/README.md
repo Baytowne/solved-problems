@@ -26,7 +26,7 @@ These are the fewest stacks possible on each board, using the paper's limit of 6
 | 12 by 22 wraparound | 4 |
 | 14 by 14 wraparound | 3 |
 
-The ordinary 8 by 33 board splits into four stacks of 66. Using copies of it, you can finish any a by b chessboard with both sides at least 224 in at most ab/66 + 16 stacks. The note for [problem 1.4](../large-chessboards) gives ab/66 + 5191 for a at least 263 and b at least 355.
+The ordinary 8 by 33 board splits into four stacks of 66. Using copies of it, you can finish any a by b chessboard with both sides at least 224 in at most ab/66 + 16 stacks. With more small boards as building blocks, 16 drops to 7. Lean accepts a proof with 56. The note for [problem 1.4](../large-chessboards) gives ab/66 + 5191 for a at least 263 and b at least 355.
 
 ### Triangles
 
@@ -46,11 +46,17 @@ Run both commands in this folder.
     python3 check.py
     python3 bound.py
 
+For the limit of 7, run this in the `tighter-limit` folder.
+
+    python3 certify.py
+
 ## Files
 
 - [boards](boards) holds the moves for the 11 chessboards and four triangles. [small](small) holds the other boards used to check the limit.
 - [check.py](check.py) replays every move in both folders.
 - [bound.py](bound.py) checks the ab/66 + 16 limit.
+- [tighter-limit](tighter-limit) has the boards and program for the limit of 7.
+- [large_rectangles.lean](large_rectangles.lean) proves the limit of 56.
 
 ## Note and source
 

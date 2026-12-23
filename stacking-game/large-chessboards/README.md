@@ -10,7 +10,7 @@ A chessboard stack holds at most 66 tokens. On an a by b board, that means you n
 
 Yes. For a at least 263 and b at least 355, the Zenodo note gives at most ab/66 + 5191 stacks. The Lean proof gives ab/66 + 22661 for the same sizes.
 
-[Problem 1.5](../more-boards) lowers the extra allowance to 16 whenever both sides are at least 224.
+[Problem 1.5](../more-boards) lowers the extra allowance to 7 whenever both sides are at least 224.
 
 On a board with one straight edge and no end in any other direction, every stack can hold exactly 66 tokens. The 8 by 33 wraparound board also splits into four stacks of 66.
 

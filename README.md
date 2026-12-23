@@ -14,7 +14,10 @@ Each cell starts with one token. You can move a whole stack onto a neighboring s
 | 1.2 | [The triangle conjecture](stacking-game/triangle-15) | For 15 rows the formula gives 34 stacks. The exact answer is 33. | [Zenodo](https://doi.org/10.5281/zenodo.25555484) |
 | 1.3 | [Shapes on a hexagonal grid](stacking-game/hexagon-shapes) | 16,974,721 shapes can form one stack, counting rotations and reflections as the same shape. | [Zenodo](https://doi.org/10.5281/zenodo.25556160) |
 | 1.4 | [Large chessboards](stacking-game/large-chessboards) | The number of extra stacks above that lower limit stays bounded as the board grows. | [Zenodo](https://doi.org/10.5281/zenodo.25559991) |
-| 1.5 | [Eleven chessboards and four larger triangles](stacking-game/more-boards) | Exact answers for 11 boards. The limit on extra stacks in [1.4](stacking-game/large-chessboards) drops to 16 for boards with both sides at least 224. Four triangles beat the formula in [1.2](stacking-game/triangle-15). | No note yet |
+| 1.5 | [Eleven chessboards and four larger triangles](stacking-game/more-boards) | Exact answers for 11 boards. The limit on extra stacks in [1.4](stacking-game/large-chessboards) drops to 7 for boards with both sides at least 224. Four triangles beat the formula in [1.2](stacking-game/triangle-15). | No note yet |
+| 1.6 | [Large triangles](stacking-game/large-triangles) | The formula in [1.2](stacking-game/triangle-15) fails for every triangle with 391 or more rows. | No note yet |
+| 1.7 | [Wraparound chessboards](stacking-game/wraparound-boards) | The expected formula fails for endlessly many boards that are 7 wide. | No note yet |
+| 1.8 | [Three hexagonal boards](stacking-game/hexagon-boards) | The 8 by 11, 9 by 9 and 9 by 10 boards each need 4 stacks. | No note yet |
 
 ## 2. Voting committees
 

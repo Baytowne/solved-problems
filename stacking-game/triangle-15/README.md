@@ -8,7 +8,7 @@ Does the formula in Conjecture 5.21 give the fewest stacks for a triangle with 1
 
 ## Answer
 
-No. The formula gives 34 stacks, but the exact answer is 33. [Problem 1.5](../more-boards) gives four larger triangles that also beat the formula.
+No. The formula gives 34 stacks, but the exact answer is 33. [Problem 1.5](../more-boards) gives four larger triangles that also beat the formula, and [problem 1.6](../large-triangles) shows that it fails for every large triangle.
 
 For 13 rows, the paper left two possibilities, 25 or 26 stacks. The answer is exactly 26.
 
