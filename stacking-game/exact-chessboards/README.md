@@ -22,7 +22,7 @@ The proof builds large boards from 56 small ones. These do most of the work.
 | 25 by 29 | 11 | ten 66s and a 65 |
 | 23 by 43 | 15 | fourteen 66s and a 65 |
 
-The 291 comes from this method. The largest case it misses is 290 by 335, where it gives one stack more than the lower limit. I don't know if that board can do better.
+The 291 comes from this method. It already misses 290 by 335, where it gives one stack more than the lower limit. I don't know if that board can do better.
 
 ## How to check
 
