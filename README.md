@@ -34,11 +34,11 @@ Voters with different weights rank three options. First place scores 1 and third
 
 Bert Dobbelaere, [Sorting networks optimized for worst case swap count](https://bertdobbelaere.github.io/sorting_networks_maxswaps.html)
 
-A sorting network sorts any input with a fixed list of comparisons. His table lists the fewest swaps known in the worst case.
+A sorting network sorts any input with a fixed list of comparisons. His table lists networks that need few swaps in the worst case.
 
 | No. | Problem | Result | Note |
 |---|---|---|---|
-| 3.1 | [Fewer swaps for 15 and 16 items](sorting-networks) | 40 swaps at worst for 15 items, down from 41. 45 for 16 items, down from 46. | No note yet |
+| 3.1 | [Fewer swaps for 15 and 16 items](sorting-networks) | 40 swaps at worst for 15 items and 45 for 16. Not new: [Zeel (Kapersky1337) reported both first](https://github.com/bertdobbelaere/SorterHunter/issues/27). | None |
 
 ## 4. Coin piles
 

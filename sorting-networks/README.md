@@ -8,14 +8,16 @@ A sorting network is a fixed list of comparisons that sorts any input. Each comp
 
 ## Answer
 
-These beat Bert Dobbelaere's public table. There are two networks for each size.
+At most 40 swaps for 15 items and 45 for 16. These results are not new. Zeel (Kapersky1337) reported the same numbers first, on December 22, 2026, in [SorterHunter issue 27](https://github.com/bertdobbelaere/SorterHunter/issues/27). I added mine here on December 23 and learned of that report afterwards.
+
+There are two networks for each size here. The first one for 15 items is the same as Zeel's. The second one for 15 and both for 16 are different networks with the same worst case.
 
 | Items | Comparisons | Layers | Worst swaps in the table | Worst swaps here |
 |---|---|---|---|---|
 | 15 | 56 | 10 | 41 | 40 |
 | 16 | 60 | 10 | 46 | 45 |
 
-I checked the table on December 23, 2026. Our average number of swaps is higher than the table's, about 22 against 21.5 for 15 items and 24.9 against 23.9 for 16. I don't know if 40 and 45 are the best possible.
+I checked the table on December 23, 2026. It did not include Zeel's networks yet. Our average number of swaps is higher than the table's, about 22 against 21.5 for 15 items and 24.9 against 23.9 for 16. I don't know if 40 and 45 are the best possible.
 
 One network for 15 items:
 
@@ -58,8 +60,8 @@ The first tests every input of 0s and 1s, which is enough to show that a network
 - [networks.txt](networks.txt) has one network per line: items, worst swaps, number of comparisons, the comparisons, then a worst input.
 - [check.py](check.py) and [worst_case.cpp](worst_case.cpp) are the checkers.
 
-## Note and source
+## Sources
 
-No note yet.
+Zeel (Kapersky1337), [Lower worst-case swap counts for 15 and 16 inputs (40 and 45)](https://github.com/bertdobbelaere/SorterHunter/issues/27), December 22, 2026. This is the first report I know of.
 
 Bert Dobbelaere, [Sorting networks optimized for worst case swap count](https://bertdobbelaere.github.io/sorting_networks_maxswaps.html). The first network found for each size reorders the wires of the one in that table.
