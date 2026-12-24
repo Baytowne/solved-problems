@@ -1,5 +1,7 @@
 # W-0401 · A superpermutation on 14 symbols
 
+See also [W-0402, my record on 12 symbols](W-0402.md).
+
 On December 24, 2026 (UTC), the [Superpermutation Almanac](https://superpermutations.com/w/W-0401) verified my entry at **93,903,135,806 letters**. It shortened the previous record by 30 letters. The [history for 14 symbols](https://superpermutations.com/n/14) tracks later results. The minimum possible length remains an open question.
 
 ## How I saved 30 letters

@@ -52,11 +52,12 @@ Each move takes one coin from each of k of the n piles. A player who can't move 
 
 ## 5. Superpermutations
 
-How short can a string be if it has to contain every ordering of 14 symbols?
+How short can a string be if it has to contain every ordering of a given set of symbols?
 
 | No. | Problem | Result | Note |
 |---|---|---|---|
 | 5.1 | [A shorter superpermutation on 14 symbols](superpermutations) | 93,903,135,806 letters. Set the record on December 24, 2026 (UTC), 30 letters shorter than W-0393. | [W-0401](https://superpermutations.com/w/W-0401) |
+| 5.2 | [A shorter superpermutation on 12 symbols](superpermutations/W-0402.md) | 522,724,214 letters. Set the record on December 24, 2026 (UTC), 59 letters shorter than W-0383. | [W-0402](https://superpermutations.com/w/W-0402) |
 
 ## How to check
 
