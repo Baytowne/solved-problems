@@ -50,6 +50,14 @@ Each move takes one coin from each of k of the n piles. A player who can't move 
 |---|---|---|---|
 | 4.1 | [Adding a move that takes from every pile](coin-piles) | Every losing position still loses in the old game only when k = n - 1, and for 5 or 6 piles with k = 2. | No note yet |
 
+## 5. Superpermutations
+
+How short can a string be if it has to contain every ordering of 14 symbols?
+
+| No. | Problem | Result | Note |
+|---|---|---|---|
+| 5.1 | [A shorter superpermutation on 14 symbols](superpermutations) | 93,903,135,806 letters. Set the record on December 24, 2026 (UTC), 30 letters shorter than W-0393. | [W-0401](https://superpermutations.com/w/W-0401) |
+
 ## How to check
 
 Run the commands in each problem's folder. The checkers need only Python 3. [1.3](stacking-game/hexagon-shapes), [1.6](stacking-game/large-triangles), [1.8](stacking-game/hexagon-boards), [1.9](stacking-game/exact-chessboards), [2.1](voting-committees) and [3.1](sorting-networks) also use a C++17 compiler. [1.8](stacking-game/hexagon-boards) also uses python-sat, and [4.1](coin-piles) uses Z3 and cvc5. The Lean proofs need Lean 4 with Mathlib.
