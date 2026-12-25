@@ -19,6 +19,7 @@ Each cell starts with one token. You can move a whole stack onto a neighboring s
 | 1.7 | [Wraparound chessboards](stacking-game/wraparound-boards) | The expected formula fails for endlessly many boards that are 7 wide. | No note yet |
 | 1.8 | [Three hexagonal boards](stacking-game/hexagon-boards) | The 8 by 11, 9 by 9 and 9 by 10 boards each need 4 stacks. | No note yet |
 | 1.9 | [Exact answer for large chessboards](stacking-game/exact-chessboards) | If both sides are at least 291, the fewest stacks is the number of cells divided by 66, rounded up. | No note yet |
+| 1.10 | [Twelve more square chessboards](stacking-game/square-boards) | Exact answers for 12 more of the 24 square boards the paper leaves open. | None |
 
 ## 2. Voting committees
 
