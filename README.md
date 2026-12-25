@@ -58,10 +58,15 @@ How short can a string be if it has to contain every ordering of a given set of 
 |---|---|---|---|
 | 5.1 | [A shorter superpermutation on 14 symbols](superpermutations) | 93,903,135,806 letters. Set the record on December 24, 2026 (UTC), 30 letters shorter than W-0393. | [W-0401](https://superpermutations.com/w/W-0401) |
 | 5.2 | [A shorter superpermutation on 12 symbols](superpermutations/W-0402.md) | 522,724,214 letters. Set the record on December 24, 2026 (UTC), 59 letters shorter than W-0383. | [W-0402](https://superpermutations.com/w/W-0402) |
+| 5.3 | [Record history for 12, 13 and 14 symbols](superpermutations/RECORDS.md) | Ten Almanac entries through December 25, 2026 (UTC), including the two above. | [W-0410](https://superpermutations.com/w/W-0410), [W-0411](https://superpermutations.com/w/W-0411), [W-0413](https://superpermutations.com/w/W-0413) |
 
 ## How to check
 
 Run the commands in each problem's folder. The checkers need only Python 3. [1.3](stacking-game/hexagon-shapes), [1.6](stacking-game/large-triangles), [1.8](stacking-game/hexagon-boards), [1.9](stacking-game/exact-chessboards), [2.1](voting-committees) and [3.1](sorting-networks) also use a C++17 compiler. [1.8](stacking-game/hexagon-boards) also uses python-sat, and [4.1](coin-piles) uses Z3 and cvc5. The Lean proofs need Lean 4 with Mathlib.
+
+## Write-ups
+
+I wrote about [the stacking game](https://bayuniverse.com/research/total-acquisition-game), [the gap in second-place scores](https://bayuniverse.com/research/voting-committees) and [why a shorter word can have more repeats](https://bayuniverse.com/research/superpermutations). Each article links back to the relevant files here.
 
 ## Notes and review
 

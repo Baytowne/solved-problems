@@ -2,6 +2,8 @@
 
 [All problems](../README.md)
 
+[When a quarter point changes the vote](https://bayuniverse.com/research/voting-committees) explains why four elections suffice to rule out 1/4. [Download the weights](https://bayuniverse.com/research/data/voting-committees.csv) in the order used by `check.py`.
+
 ## Question
 
 Voters with different weights rank three options. First place scores 1, second scores s and third scores 0. Ties go to the first option in order.

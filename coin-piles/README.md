@@ -8,6 +8,22 @@ There are n piles of coins. A move takes one coin from each of k piles, and a pl
 
 For which k and n, with 1 < k < n, does every losing position of the new game also lose in the old one? A losing position is one where the player about to move can't win.
 
+## A four-pile example
+
+Start with 1, 2, 2 and 4 coins and take from two piles per turn. Taking from the two piles of size 2 leaves 1, 1, 1 and 4. Whatever the other player does, you can use the remaining single coins on your next turn and leave one nonempty pile.
+
+Allow a move from all four piles and the other player can immediately leave 0, 0, 0 and 3. Here are all the openings up to reordering, with one winning reply to each.
+
+| After the first move | After the reply |
+|---|---|
+| 0, 1, 1, 3 | 0, 0, 0, 3 |
+| 0, 1, 2, 4 | 0, 0, 2, 3 |
+| 0, 2, 2, 3 | 0, 1, 2, 2 |
+| 1, 1, 1, 4 | 0, 0, 0, 3 |
+| 1, 1, 2, 3 | 0, 0, 2, 3 |
+
+Each reply ends the game or leaves exactly two more turns.
+
 ## Answer
 
 Only when k = n - 1, and for (n, k) = (5, 2) and (6, 2). Dufour and Heubach proved the case k = n - 1.

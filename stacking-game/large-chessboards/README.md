@@ -2,6 +2,8 @@
 
 [All problems](../../README.md)
 
+[Problem 1.9](../exact-chessboards) gives the exact answer when both sides are at least 291. This page keeps the earlier bound and its Lean proof.
+
 ## Question
 
 A chessboard stack holds at most 66 tokens. On an a by b board, that means you need at least ab/66 stacks. Can the number of extra stacks stay below a fixed limit as the board grows?

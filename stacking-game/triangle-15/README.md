@@ -2,6 +2,8 @@
 
 [All problems](../../README.md)
 
+[Read the illustrated explanation](https://bayuniverse.com/research/total-acquisition-game). [Problem 1.6](../large-triangles) shows why the formula also fails for every triangle with at least 391 rows.
+
 ## Question
 
 Does the formula in Conjecture 5.21 give the fewest stacks for a triangle with 15 rows?
